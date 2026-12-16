@@ -1,0 +1,136 @@
+{
+  "platos": [
+    {
+      "nombre": "Pique Macho",
+      "categoria": "Platos de fondo",
+      "precio": 45,
+      "descripcion": "Clásico cochabambino con trozos de carne de res, salchicha, papas fritas, cebolla, tomate y locoto. Ideal para compartir.",
+      "imagen": "https://zaffaron.com/_next/image?url=https%3A%2F%2Fgivukaorkjkksslrzuum.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Frecipe-images%2Frecipes%2Fjob-cfe1f585-927b-480e-b829-c39e52288fbb.jpg&w=1920&q=75",
+      "disponible": true,
+      "id": "1"
+    },
+    {
+      "nombre": "Silpancho",
+      "categoria": "Platos de fondo",
+      "precio": 25,
+      "descripcion": "Carne apanada y extendida sobre una cama de arroz y papa, acompañada de huevo frito, ensalada de cebolla y tomate.",
+      "imagen": "https://cdn.menuella.net/cdn-cgi/image/width=1448,height=1086,fit=cover,quality=82,format=auto/food/dishes/silpancho.png",
+      "disponible": true,
+      "id": "2"
+    },
+    {
+      "nombre": "Sopa de Maní",
+      "categoria": "Sopas",
+      "precio": 20,
+      "descripcion": "Sopa cremosa de maní molido con papa, fideo, arvejas y perejil, un imprescindible de la cocina cochabambina.",
+      "imagen": "https://thebolivianfoodie.com/wp-content/uploads/2025/06/Sopa-de-mani-bolivia-peanut-soup-gastronomia-the-bolivian-foodie-alvaro-ruiz-fotografia.jpg",
+      "disponible": true,
+      "id": "3"
+    },
+    {
+      "nombre": "Chicharrón de Cerdo",
+      "categoria": "Platos de fondo",
+      "precio": 40,
+      "descripcion": "Trozos de cerdo cocidos y dorados en su propia grasa, servidos con mote, papa, chuño y llajwa.",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2dA9CJ_FchLD_Z-u6IcN40c0onZUvHPhfu4GVCuctdPMQ3N8Z7NJdRh0&s=10",
+      "disponible": true,
+      "id": "4"
+    },
+    {
+      "nombre": "Trancapecho",
+      "categoria": "Platos de fondo",
+      "precio": 20,
+      "descripcion": "Pan con carne apanada, papa, huevo, arroz y ensalada. El sándwich cochabambino por excelencia.",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUfLy7zqd78nJ7sfl9BWZNXkZSyFylipwT2jgadxEJArIwEQXyxCIdxYDO&s=10",
+      "disponible": true,
+      "id": "5"
+    },
+    {
+      "id": "6",
+      "nombre": "Anticuchos",
+      "categoria": "Entradas",
+      "precio": 15,
+      "descripcion": "Brochetas de corazón de res marinadas y asadas a la parrilla, acompañadas de papa y salsa de maní picante.",
+      "imagen": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600&q=80&auto=format&fit=crop",
+      "disponible": true
+    },
+    {
+      "nombre": "Salteñas",
+      "categoria": "Entradas",
+      "precio": 8,
+      "descripcion": "Empanadas jugosas al horno rellenas de jigote de carne o pollo, papa, arvejas y un toque dulce y picante.",
+      "imagen": "https://chipabythedozen.com/wp-content/uploads/2020/08/Saltenas-Bolivianas-de-Pollo.jpg",
+      "disponible": true,
+      "id": "7"
+    },
+    {
+      "nombre": "Lapping",
+      "categoria": "Platos de fondo",
+      "precio": 28,
+      "descripcion": "Pecho de res asado servido con mote, papa hervida y ensalada fresca con ají. Sabor tradicional del valle.",
+      "imagen": "https://recetasbolivia.com/wp-content/uploads/la-casa-del-lapping-boliviano.webp",
+      "disponible": true,
+      "id": "8"
+    },
+    {
+      "nombre": "Charque",
+      "categoria": "Platos de fondo",
+      "precio": 35,
+      "descripcion": "Carne de res deshidratada y frita, acompañada de mote, huevo duro, queso y papa. Plato típico de Cochabamba.",
+      "imagen": "https://cdn.bolivia.com/gastronomia/2012/08/26/charquecan-3487.jpg",
+      "disponible": true,
+      "id": "9"
+    },
+    {
+      "nombre": "Api con Buñuelos",
+      "categoria": "Bebidas",
+      "precio": 12,
+      "descripcion": "Bebida caliente de maíz morado acompañada de buñuelos esponjosos espolvoreados con azúcar.",
+      "imagen": "https://media.todojujuy.com/p/1b4e6bf5aafc38e9f2f1aaadd00af170/adjuntos/227/imagenes/003/342/0003342861/1200x675/smart/api-pastel.png",
+      "disponible": true,
+      "id": "10"
+    },
+    {
+      "nombre": "Chicha Cochabambina",
+      "categoria": "Bebidas",
+      "precio": 10,
+      "descripcion": "Bebida tradicional fermentada de maíz, refrescante y representativa de la tradición valluna.",
+      "imagen": "https://www.lostiempos.com/sites/default/files/styles/noticia_detalle/public/media_imagen/2021/8/27/chicha_ok_jr.jpg?itok=mXeT7KZM",
+      "disponible": true,
+      "id": "11"
+    },
+    {
+      "nombre": "Huminta",
+      "categoria": "Entradas",
+      "precio": 10,
+      "descripcion": "Pastel dulce o salado de choclo tierno con queso, envuelto en chala y cocido al vapor. Tradición cochabambina.",
+      "imagen": "https://gastronomiabolivia.com/wp-content/uploads/humintas-al-horno.jpg",
+      "disponible": true,
+      "id": "12"
+    }
+  ],
+  "pedidos": [
+    {
+      "id": "1",
+      "cliente": "María López",
+      "telefono": "70001234",
+      "platoId": "1",
+      "platoNombre": "Pique Macho",
+      "cantidad": 1,
+      "nota": "Con poco locoto",
+      "estado": "pendiente"
+    },
+    {
+      "cliente": "Nahuel Alegre",
+      "telefono": "70024530",
+      "platoId": "1",
+      "platoNombre": "Pique Macho",
+      "cantidad": 1,
+      "nota": "Con la cebolla aparte",
+      "estado": "pendiente",
+      "id": "sbgHT0hiNpQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
+
