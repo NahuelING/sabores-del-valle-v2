@@ -1,21 +1,21 @@
 :root {
-  --bg: #fbf6f0;
-  --bg-warm: #f3e9de;
-  --surface: #fffdfb;
-  --text: #2f241d;
-  --muted: #6f6258;
-  --primary: #b85c38;
-  --primary-dark: #8f4224;
-  --primary-soft: #f8ece6;
+  --bg: #fffdf9;
+  --bg-warm: #fdf1d6;
+  --surface: #ffffff;
+  --text: #2b1416;
+  --muted: #6b5557;
+  --primary: #b8124f;
+  --primary-dark: #8d0b3b;
+  --primary-soft: #fde8ef;
   --accent: #d89b5c;
   --olive: #6b7a57;
-  --border: #eadfd3;
+  --border: #f0e4e0;
   --ok: #3f7a57;
   --danger: #b54a3c;
-  --radius: 14px;
+  --radius: 24px;
   --shadow: 0 10px 30px rgba(58, 40, 28, 0.08);
   --shadow-lg: 0 18px 50px rgba(58, 40, 28, 0.13);
-  font-family: "DM Sans", "Segoe UI", Tahoma, sans-serif;
+  font-family: "Figtree", "Segoe UI", Tahoma, sans-serif;
   line-height: 1.6;
   color: var(--text);
   background: var(--bg);
@@ -30,10 +30,7 @@
 body {
   margin: 0;
   min-width: 320px;
-  background:
-    radial-gradient(ellipse 900px 500px at -10% -10%, #f6dfcf 0%, transparent 70%),
-    radial-gradient(ellipse 700px 400px at 100% 0%, #efe6d4 0%, transparent 70%),
-    var(--bg);
+  background: var(--bg);
 }
 
 img {
@@ -51,7 +48,7 @@ h1, h2, h3, p {
 }
 
 h1, h2, h3, .section-title, .brand-name {
-  font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+  font-family: "Bricolage Grotesque", Georgia, "Times New Roman", serif;
 }
 
 .app {
@@ -73,12 +70,11 @@ h1, h2, h3, .section-title, .brand-name {
   justify-content: center;
   gap: 0.4rem;
   padding: 0.8rem 1.4rem;
-  border-radius: 8px;
+  border-radius: 999px;
   border: 1px solid transparent;
   font: inherit;
   font-size: 0.92rem;
   font-weight: 700;
-  letter-spacing: 0.2px;
   cursor: pointer;
   transition: transform 0.15s ease, background-color 0.2s, color 0.2s, border-color 0.2s, box-shadow 0.2s;
 }
@@ -90,18 +86,18 @@ h1, h2, h3, .section-title, .brand-name {
 .btn-primary {
   background: var(--primary);
   color: #fff;
-  box-shadow: 0 4px 14px rgba(184, 92, 56, 0.25);
+  box-shadow: 0 4px 14px rgba(184, 18, 79, 0.25);
 }
 
 .btn-primary:hover {
   background: var(--primary-dark);
-  box-shadow: 0 6px 18px rgba(184, 92, 56, 0.32);
+  box-shadow: 0 6px 18px rgba(184, 18, 79, 0.32);
 }
 
 .btn-outline {
   background: transparent;
   color: var(--primary);
-  border-color: #dcb9a8;
+  border-color: #e8a9bf;
 }
 
 .btn-outline:hover {
@@ -133,7 +129,7 @@ h1, h2, h3, .section-title, .brand-name {
 .section-title {
   font-size: 2.4rem;
   line-height: 1.2;
-  color: #3b2a20;
+  color: #3d0f14;
   margin-bottom: 0.5rem;
 }
 
@@ -173,14 +169,14 @@ label {
   font-size: 0.88rem;
   font-weight: 600;
   margin-bottom: 0.35rem;
-  color: #3b2a20;
+  color: #3d0f14;
 }
 
 input, select, textarea {
   width: 100%;
   padding: 0.78rem 0.9rem;
   border: 1px solid #dacec1;
-  border-radius: 8px;
+  border-radius: 14px;
   font: inherit;
   font-size: 0.95rem;
   color: var(--text);
@@ -190,8 +186,8 @@ input, select, textarea {
 
 input:focus, select:focus, textarea:focus {
   outline: none;
-  border-color: #d49a7f;
-  box-shadow: 0 0 0 4px #f9efe9;
+  border-color: #d65c86;
+  box-shadow: 0 0 0 4px #fde8ef;
 }
 
 .field {
@@ -211,8 +207,6 @@ input:focus, select:focus, textarea:focus {
   border-radius: 999px;
   font-size: 0.74rem;
   font-weight: 700;
-  letter-spacing: 0.3px;
-  text-transform: uppercase;
   background: #efe6da;
   color: #5a4637;
 }
@@ -235,4 +229,15 @@ input:focus, select:focus, textarea:focus {
   .section-title {
     font-size: 1.9rem;
   }
+}
+
+h1, h2 { letter-spacing: -0.02em; }
+:focus-visible { outline: 3px solid #ffc53d; outline-offset: 2px; }
+
+/* Franja inspirada en el aguayo */
+.aguayo {
+  height: 12px;
+  background: repeating-linear-gradient(90deg,
+    #b8124f 0 48px, #ffc53d 48px 60px, #1f5c3d 60px 84px, #fffdf9 84px 88px,
+    #e8590c 88px 112px, #3d0f14 112px 124px);
 }

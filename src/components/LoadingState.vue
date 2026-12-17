@@ -21,7 +21,7 @@ defineProps({
 .spinner {
   width: 20px;
   height: 20px;
-  border: 3px solid #eadfd4;
+  border: 3px solid var(--border);
   border-top-color: var(--primary);
   border-radius: 50%;
   animation: spin 0.8s linear infinite;

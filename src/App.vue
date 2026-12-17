@@ -6,6 +6,7 @@ import AppFooter from './components/AppFooter.vue'
 <template>
   <div class="app">
     <NavBar />
+    <div class="aguayo" aria-hidden="true"></div>
     <main class="main">
       <RouterView />
     </main>

@@ -73,7 +73,7 @@ onMounted(cargar)
 .back {
   background: none;
   border: none;
-  color: #6f6258;
+  color: var(--muted);
   font: inherit;
   font-weight: 600;
   cursor: pointer;
@@ -92,7 +92,7 @@ onMounted(cargar)
   gap: 0;
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 20px;
+  border-radius: var(--radius);
   overflow: hidden;
   box-shadow: var(--shadow-lg);
 }
@@ -102,7 +102,7 @@ onMounted(cargar)
   height: 100%;
   min-height: 520px;
   object-fit: cover;
-  background: #efe6dc;
+  background: var(--bg-warm);
 }
 .detail-info {
   padding: 3rem;
@@ -117,18 +117,18 @@ onMounted(cargar)
   text-transform: uppercase;
   letter-spacing: 1.5px;
   margin-bottom: 0.7rem;
-  font-family: "DM Sans", sans-serif;
+  font-family: "Figtree", sans-serif;
 }
 .detail-title {
   font-size: 2.8rem;
-  color: #3b2a20;
+  color: #3d0f14;
   margin-bottom: 1rem;
   line-height: 1.15;
 }
 .detail-divider {
   width: 60px;
   height: 3px;
-  background: linear-gradient(90deg, var(--primary), #e3b08f);
+  background: linear-gradient(90deg, var(--primary), var(--accent));
   border-radius: 2px;
   margin-bottom: 1.4rem;
 }
@@ -144,23 +144,23 @@ onMounted(cargar)
   font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 1px;
-  color: #8a7a6d;
+  color: var(--muted);
   font-weight: 700;
   margin-bottom: 0.2rem;
 }
 .detail-price {
   font-size: 2rem;
   font-weight: 800;
-  color: #a84d2d;
-  font-family: "DM Sans", sans-serif;
+  color: var(--primary);
+  font-family: "Figtree", sans-serif;
 }
 .detail-availability { margin-bottom: 1.8rem; }
 .detail-actions { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
 .detail-note {
   font-size: 0.85rem;
-  color: #8a7a6d;
+  color: var(--muted);
   padding-top: 1.2rem;
-  border-top: 1px solid #efe6dc;
+  border-top: 1px solid var(--border);
   font-style: italic;
 }
 @media (max-width: 900px) {

@@ -126,7 +126,7 @@ onMounted(cargar)
 .hero-media {
   position: relative;
   min-height: 560px;
-  border-radius: 20px;
+  border-radius: var(--radius);
   overflow: hidden;
   display: flex;
   align-items: flex-end;
@@ -142,35 +142,35 @@ onMounted(cargar)
 .hero-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgba(45, 30, 22, 0.78) 0%, rgba(45, 30, 22, 0.55) 45%, rgba(45, 30, 22, 0.15) 100%);
+  background: linear-gradient(90deg, rgba(61, 15, 20, 0.78) 0%, rgba(61, 15, 20, 0.55) 45%, rgba(61, 15, 20, 0.15) 100%);
 }
 .hero-content {
   position: relative;
   z-index: 2;
   padding: 3.5rem;
   max-width: 680px;
-  color: #fff8f2;
+  color: #fff;
 }
 .eyebrow {
-  color: #f2c9a8;
+  color: #ffc53d;
   font-weight: 700;
   font-size: 0.8rem;
   text-transform: uppercase;
   letter-spacing: 2px;
   margin-bottom: 1rem;
-  font-family: "DM Sans", sans-serif;
+  font-family: "Figtree", sans-serif;
 }
 .eyebrow-dark { color: var(--primary); }
 .hero h1 {
   font-size: 3.6rem;
   line-height: 1.08;
-  color: #fff8f2;
+  color: #fff;
   margin-bottom: 1.2rem;
-  letter-spacing: -0.5px;
+  letter-spacing: -0.02em;
 }
-.hero-accent { color: #f0c89e; font-style: italic; }
+.hero-accent { color: #ffc53d; font-style: italic; }
 .hero-lead {
-  color: #efe2d6;
+  color: #fde8ef;
   font-size: 1.1rem;
   max-width: 500px;
   margin-bottom: 2rem;
@@ -182,9 +182,9 @@ onMounted(cargar)
   align-items: center;
   justify-content: center;
   padding: 0.8rem 1.4rem;
-  border-radius: 8px;
-  border: 1px solid rgba(255,248,242,0.55);
-  color: #fff8f2;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.55);
+  color: #fff;
   font-weight: 700;
   font-size: 0.92rem;
   background: rgba(255,255,255,0.06);
@@ -212,18 +212,18 @@ onMounted(cargar)
 .feature-icon {
   width: 48px;
   height: 48px;
-  border-radius: 12px;
-  background: #fbefe8;
+  border-radius: 14px;
+  background: var(--primary-soft);
   color: var(--primary);
   display: grid;
   place-items: center;
   flex-shrink: 0;
 }
 .feature h3 {
-  color: #3b2a20;
+  color: #3d0f14;
   margin-bottom: 0.35rem;
   font-size: 1.05rem;
-  font-family: "DM Sans", sans-serif;
+  font-family: "Figtree", sans-serif;
   font-weight: 700;
 }
 .feature p { color: var(--muted); font-size: 0.9rem; line-height: 1.7; }
@@ -232,9 +232,9 @@ onMounted(cargar)
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 0;
-  background: #f6eee6;
+  background: var(--bg-warm);
   border: 1px solid var(--border);
-  border-radius: 20px;
+  border-radius: var(--radius);
   overflow: hidden;
   margin: 1rem 0 3rem;
   box-shadow: var(--shadow);
@@ -251,7 +251,7 @@ onMounted(cargar)
 .about-text h2 {
   font-size: 2.6rem;
   line-height: 1.15;
-  color: #3b2a20;
+  color: #3d0f14;
   margin-bottom: 1.2rem;
 }
 .about-text p {
@@ -277,29 +277,29 @@ onMounted(cargar)
 
 .cta {
   margin-top: 3.5rem;
-  background: linear-gradient(135deg, #b85c38 0%, #8f4224 100%);
-  border-radius: 20px;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  border-radius: var(--radius);
   padding: 3.5rem 2rem;
   text-align: center;
-  color: #fff8f2;
-  box-shadow: 0 16px 40px rgba(143, 66, 36, 0.25);
+  color: #fff;
+  box-shadow: 0 16px 40px rgba(141, 11, 59, 0.25);
 }
 .cta-inner { max-width: 560px; margin: 0 auto; }
-.cta .eyebrow { color: #f3d7c4; justify-content: center; }
+.cta .eyebrow { color: #ffc53d; justify-content: center; }
 .cta h2 {
   font-size: 2.6rem;
-  color: #fff8f2;
+  color: #fff;
   margin-bottom: 0.8rem;
 }
 .cta p {
-  color: #f3e3d8;
+  color: #fde8ef;
   font-size: 1.05rem;
   margin-bottom: 1.8rem;
   line-height: 1.75;
 }
 .cta .btn-primary {
-  background: #fff8f2;
-  color: #8f4224;
+  background: #fff;
+  color: var(--primary-dark);
   box-shadow: none;
 }
 .cta .btn-primary:hover { background: #fff; }
@@ -307,7 +307,7 @@ onMounted(cargar)
 @media (max-width: 960px) {
   .hero-media { min-height: 480px; }
   .hero h1 { font-size: 2.8rem; }
-  .hero-overlay { background: linear-gradient(180deg, rgba(45,30,22,0.35) 0%, rgba(45,30,22,0.78) 100%); }
+  .hero-overlay { background: linear-gradient(180deg, rgba(61,15,20,0.35) 0%, rgba(61,15,20,0.78) 100%); }
   .hero-media { align-items: flex-end; }
   .grid { grid-template-columns: repeat(2, 1fr); }
   .about-strip { grid-template-columns: 1fr; }

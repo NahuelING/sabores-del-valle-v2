@@ -27,8 +27,8 @@
 
 <style scoped>
 .footer {
-  background: #3a2a21;
-  color: #e8ddd2;
+  background: #3d0f14;
+  color: #fde8ef;
   padding: 3rem 0 0;
   margin-top: 1rem;
 }
@@ -42,9 +42,9 @@
   border-bottom: 1px solid rgba(255,255,255,0.12);
 }
 .footer-brand {
-  font-family: "Playfair Display", Georgia, serif;
+  font-family: "Bricolage Grotesque", Georgia, serif;
   font-size: 1.5rem;
-  color: #fff6ef;
+  color: #fff;
   margin-bottom: 0.7rem;
   display: flex;
   align-items: center;
@@ -54,12 +54,12 @@
   width: 46px;
   height: 46px;
   object-fit: contain;
-  border-radius: 8px;
-  background: #fffaf6;
+  border-radius: 12px;
+  background: var(--bg);
   padding: 2px;
 }
 .footer-text {
-  color: #cfc0b2;
+  color: #e6cdd3;
   font-size: 0.94rem;
   line-height: 1.7;
   max-width: 320px;
@@ -69,12 +69,12 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 1px;
-  color: #e8c9a8;
+  color: #ffc53d;
   margin-bottom: 0.8rem;
 }
 .footer-col p:not(.footer-label) {
   font-size: 0.92rem;
-  color: #d8cabe;
+  color: #f0d9df;
   margin-bottom: 0.35rem;
 }
 .footer-bottom {
@@ -85,7 +85,7 @@
   justify-content: space-between;
   gap: 1rem;
   font-size: 0.82rem;
-  color: #a99a8d;
+  color: #c9a7ad;
 }
 @media (max-width: 800px) {
   .footer-inner { grid-template-columns: 1fr; gap: 1.8rem; width: min(1180px, calc(100% - 2rem)); }

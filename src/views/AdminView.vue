@@ -323,27 +323,27 @@ onMounted(() => {
 
 <style scoped>
 .admin-header { margin-bottom: 0.5rem; }
-.eyebrow { color: var(--primary); font-weight: 700; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 0.4rem; font-family: "DM Sans", sans-serif; }
+.eyebrow { color: var(--primary); font-weight: 700; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 0.4rem; font-family: "Figtree", sans-serif; }
 .tabs { display: flex; gap: 0.6rem; margin-bottom: 1.25rem; }
-.tab { padding: 0.75rem 1.25rem; border: 1px solid var(--border); background: #fff; border-radius: 8px; font: inherit; font-weight: 700; color: var(--muted); cursor: pointer; transition: all 0.2s; }
-.tab:hover { color: #3b2a20; }
-.tab.active { color: var(--primary); border-color: #e3cabc; background: #fbf1ec; box-shadow: 0 2px 8px rgba(184,92,56,0.08); }
+.tab { padding: 0.75rem 1.25rem; border: 1px solid var(--border); background: #fff; border-radius: 999px; font: inherit; font-weight: 700; color: var(--muted); cursor: pointer; transition: all 0.2s; }
+.tab:hover { color: #3d0f14; }
+.tab.active { color: var(--primary); border-color: #e8a9bf; background: var(--primary-soft); box-shadow: 0 2px 8px rgba(184,18,79,0.08); }
 .admin-layout { display: grid; grid-template-columns: minmax(0, 420px) minmax(0, 1fr); gap: 1.25rem; align-items: start; }
-.form-card, .list-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 1.5rem; box-shadow: var(--shadow); }
-.form-title { font-size: 1.4rem; color: #3b2a20; margin-bottom: 1rem; }
+.form-card, .list-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; box-shadow: var(--shadow); }
+.form-title { font-size: 1.4rem; color: #3d0f14; margin-bottom: 1rem; }
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
 .check-field { margin-bottom: 1rem; }
 .check-label { display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 600; cursor: pointer; }
 .check-label input { width: auto; accent-color: var(--primary); }
 .form-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; }
-.form-msg { margin-bottom: 0.9rem; font-size: 0.9rem; color: #5a4a3d; padding: 0.75rem 0.9rem; background: #fbf6f1; border-radius: 8px; border: 1px solid var(--border); }
+.form-msg { margin-bottom: 0.9rem; font-size: 0.9rem; color: var(--muted); padding: 0.75rem 0.9rem; background: var(--bg-warm); border-radius: 14px; border: 1px solid var(--border); }
 .list-head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 0.75rem; }
 .list-head .form-title { margin-bottom: 0; }
 .table-wrap { overflow-x: auto; }
 .table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
-.table th, .table td { padding: 0.85rem 0.6rem; border-bottom: 1px solid #eee5db; text-align: left; vertical-align: top; }
-.table th { font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.5px; color: #7a6d61; font-weight: 700; }
-.table tbody tr:hover { background: #fdf9f6; }
+.table th, .table td { padding: 0.85rem 0.6rem; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+.table th { font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.5px; color: var(--muted); font-weight: 700; }
+.table tbody tr:hover { background: var(--primary-soft); }
 .actions { white-space: nowrap; display: flex; gap: 0.4rem; flex-wrap: wrap; }
 .nota { display: block; font-size: 0.8rem; color: var(--muted); margin-top: 0.25rem; font-style: italic; }
 @media (max-width: 1000px) { .admin-layout { grid-template-columns: 1fr; } }
@@ -351,8 +351,8 @@ onMounted(() => {
   .form-row { grid-template-columns: 1fr; }
   .table thead { display: none; }
   .table, .table tbody, .table tr, .table td { display: block; width: 100%; }
-  .table tr { padding: 0.85rem 0; border-bottom: 1px solid #e6ddd2; }
+  .table tr { padding: 0.85rem 0; border-bottom: 1px solid var(--border); }
   .table td { border: none; padding: 0.25rem 0; }
-  .table td::before { content: attr(data-label) ": "; font-weight: 700; color: #6f655a; }
+  .table td::before { content: attr(data-label) ": "; font-weight: 700; color: var(--muted); }
 }
 </style>

@@ -47,14 +47,14 @@ defineProps({
   width: 100%;
   height: 240px;
   object-fit: cover;
-  background: #efe6dc;
+  background: var(--bg-warm);
   transition: transform 0.5s ease;
 }
 .card:hover .card-img { transform: scale(1.04); }
 .card-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(47, 36, 29, 0.45), transparent 60%);
+  background: linear-gradient(to top, rgba(61, 15, 20, 0.45), transparent 60%);
   display: flex;
   align-items: flex-end;
   justify-content: flex-start;
@@ -86,7 +86,7 @@ defineProps({
 }
 .card-title {
   font-size: 1.4rem;
-  color: #3b2a20;
+  color: #3d0f14;
   line-height: 1.25;
   margin-top: 0.1rem;
 }
@@ -107,22 +107,22 @@ defineProps({
   justify-content: space-between;
   gap: 0.75rem;
   padding-top: 0.9rem;
-  border-top: 1px solid #f0e7de;
+  border-top: 1px solid var(--border);
 }
 .card-price {
   font-weight: 800;
   font-size: 1.2rem;
-  color: #a84d2d;
-  font-family: "DM Sans", sans-serif;
+  color: var(--primary);
+  font-family: "Figtree", sans-serif;
 }
 .card-link {
   font-size: 0.88rem;
   font-weight: 700;
-  color: #5c4a3e;
+  color: var(--muted);
   transition: color 0.2s;
 }
 .card-link:hover { color: var(--primary); }
 @media (hover: none) {
-  .card-overlay { opacity: 1; background: linear-gradient(to top, rgba(47, 36, 29, 0.35), transparent 50%); }
+  .card-overlay { opacity: 1; background: linear-gradient(to top, rgba(61, 15, 20, 0.35), transparent 50%); }
 }
 </style>

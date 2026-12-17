@@ -82,7 +82,7 @@ onMounted(cargar)
 <style scoped>
 .page-hero {
   position: relative;
-  border-radius: 18px;
+  border-radius: var(--radius);
   overflow: hidden;
   min-height: 300px;
   display: flex;
@@ -93,20 +93,20 @@ onMounted(cargar)
 .page-hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .page-hero-overlay {
   position: absolute; inset: 0;
-  background: linear-gradient(to top, rgba(45,30,22,0.75) 0%, rgba(45,30,22,0.2) 70%);
+  background: linear-gradient(to top, rgba(61,15,20,0.75) 0%, rgba(61,15,20,0.2) 70%);
 }
 .page-hero-content {
-  position: relative; z-index: 2; padding: 2.5rem; color: #fff8f2;
+  position: relative; z-index: 2; padding: 2.5rem; color: #fff;
 }
 .eyebrow {
-  color: #f2c9a8; font-weight: 700; font-size: 0.78rem;
+  color: #ffc53d; font-weight: 700; font-size: 0.78rem;
   text-transform: uppercase; letter-spacing: 2px; margin-bottom: 0.5rem;
-  font-family: "DM Sans", sans-serif;
+  font-family: "Figtree", sans-serif;
 }
 .page-hero-content h1 {
-  font-size: 3rem; color: #fff8f2; margin-bottom: 0.4rem; line-height: 1.1;
+  font-size: 3rem; color: #fff; margin-bottom: 0.4rem; line-height: 1.1;
 }
-.page-hero-content p { color: #efe2d6; font-size: 1.02rem; }
+.page-hero-content p { color: #fde8ef; font-size: 1.02rem; }
 .filters {
   display: grid;
   grid-template-columns: 1fr 280px;

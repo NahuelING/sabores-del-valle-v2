@@ -31,7 +31,7 @@ const open = ref(false)
 
 <style scoped>
 .header {
-  background: rgba(255, 251, 247, 0.94);
+  background: rgba(255, 253, 249, 0.94);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border);
   position: sticky;
@@ -52,13 +52,13 @@ const open = ref(false)
   display: inline-flex;
   align-items: center;
   gap: 0.85rem;
-  color: #3b2a20;
+  color: #3d0f14;
 }
 .brand-logo {
   width: 54px;
   height: 54px;
   object-fit: contain;
-  border-radius: 10px;
+  border-radius: 14px;
   flex-shrink: 0;
   display: block;
 }
@@ -66,16 +66,16 @@ const open = ref(false)
 .brand-name {
   font-size: 1.45rem;
   font-weight: 700;
-  color: #3b2a20;
+  color: #3d0f14;
 }
 .brand-tag {
   font-size: 0.72rem;
   font-weight: 600;
-  color: #8a7668;
+  color: var(--muted);
   letter-spacing: 0.6px;
   text-transform: uppercase;
   margin-top: 2px;
-  font-family: "DM Sans", sans-serif;
+  font-family: "Figtree", sans-serif;
 }
 .nav {
   display: flex;
@@ -84,23 +84,23 @@ const open = ref(false)
 }
 .nav-link {
   padding: 0.6rem 1rem;
-  border-radius: 8px;
-  color: #5c4a3e;
+  border-radius: 999px;
+  color: var(--muted);
   font-weight: 600;
   font-size: 0.92rem;
   transition: color 0.2s, background-color 0.2s;
 }
 .nav-link:hover {
-  background: #f8efe8;
+  background: var(--primary-soft);
   color: var(--primary);
 }
 .nav-link.router-link-active {
   color: var(--primary);
-  background: #faeee8;
+  background: var(--primary-soft);
 }
 .nav-admin {
   margin-left: 0.4rem;
-  border: 1px solid #e6d4c8;
+  border: 1px solid #e8a9bf;
   color: var(--primary);
 }
 .menu-btn {
@@ -108,7 +108,7 @@ const open = ref(false)
   width: 44px;
   height: 44px;
   border: 1px solid var(--border);
-  border-radius: 8px;
+  border-radius: 14px;
   background: #fff;
   padding: 9px;
   cursor: pointer;
@@ -119,7 +119,7 @@ const open = ref(false)
 .menu-btn span {
   display: block;
   height: 2px;
-  background: #5a4a3d;
+  background: var(--muted);
   border-radius: 2px;
 }
 @media (max-width: 820px) {
